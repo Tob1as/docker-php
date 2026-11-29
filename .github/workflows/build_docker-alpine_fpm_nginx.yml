@@ -35,7 +35,7 @@ jobs:
         id: matrix
         shell: bash
         run: |
-          echo 'php_matrix=["8.3","8.4","8.5"]' >> "$GITHUB_OUTPUT"
+          echo 'php_matrix=["8.3","8.4","8.5","8.6"]' >> "$GITHUB_OUTPUT"
 
       - name: Generate build variables
         id: vars
